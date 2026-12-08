@@ -1,0 +1,12 @@
+services:
+  hr-policy-assistant:
+    build: .
+    container_name: aarohan-hr-policy-assistant
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - POLICIES_DIR=/app/policies
+    volumes:
+      - ./policies:/app/policies:ro
+    restart: unless-stopped

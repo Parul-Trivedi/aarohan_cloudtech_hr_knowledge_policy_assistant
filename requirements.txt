@@ -1,0 +1,2 @@
+# Zero external dependencies required for 100% offline runtime.
+# Python standard library powers BM25 RAG, escalation routing, PII redaction, CLI, and Web UI.
